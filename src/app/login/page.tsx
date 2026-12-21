@@ -1,0 +1,5 @@
+import Link from "next/link";
+import { Video, ArrowLeft } from "lucide-react";
+export default function LoginPage() {
+  return <main className="auth-page"><Link href="/" className="brand"><span className="brand-mark"><Video size={20}/></span> TOOLINE<span className="brand-light">CALL</span></Link><section className="auth-card"><div className="create-symbol"><Video size={25}/></div><h1>Bem-vindo de volta</h1><p>Entre no seu espaço de trabalho TOOLINECALL.</p><form action="#"><label htmlFor="email">Email profissional</label><input id="email" type="email" placeholder="nome@empresa.com" required/><label htmlFor="password">Palavra-passe</label><input id="password" type="password" placeholder="A sua palavra-passe" required/><button className="button full-button" type="button" onClick={()=>alert("A autenticação Supabase será activada na próxima etapa.")}>Entrar</button></form><div className="auth-note">Autenticação ainda não ligada. Esta é a estrutura visual da V1.</div><Link href="/" className="back-link"><ArrowLeft size={15}/> Voltar ao início</Link></section></main>;
+}
